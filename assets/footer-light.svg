@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 56" width="100%" role="img" aria-label="Footer telemetry">
+  <defs>
+    <linearGradient id="pulseLineL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E2E8F0" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#0284C7" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#E2E8F0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'SF Mono', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  </style>
+  <line x1="40" y1="14" x2="920" y2="14" stroke="#E2E8F0" stroke-width="1"/>
+  <rect y="13" width="140" height="2" rx="1" fill="url(#pulseLineL)">
+    <animate attributeName="x" values="40;780;40" dur="9s" repeatCount="indefinite"/>
+  </rect>
+  <text x="480" y="39" text-anchor="middle" class="mono" font-size="11" fill="#64748B" letter-spacing="1.2">FIRST PRINCIPLES  ·  DEEP WORK  ·  COMPOUNDING IMPACT</text>
+</svg>
